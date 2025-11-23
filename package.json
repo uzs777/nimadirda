@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "dotevn": "^0.0.1-security",
+    "express": "^5.1.0",
+    "mongoose": "^9.0.0"
+  },
+  "name": "express-mongodb",
+  "version": "1.0.0",
+  "main": "",
+  "type": "module",
+  "scripts": {
+    "dev": "nodemon src/main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
